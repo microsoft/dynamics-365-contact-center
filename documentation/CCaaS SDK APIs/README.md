@@ -29,9 +29,7 @@ You can refer to [sample implementation of CTIDriver utilizing Embed SDK](../../
 
 ### Contact Center workspace in Salesforce
 
-For the CCW Salesforce project page, package availability and download disclaimer, prerequisites, and brief installation instructions, see [Dynamics 365 Contact Center workspace in Salesforce](../../samples/CCW-Salesforce/README.md).
-
-This project page is separate from the existing CTI driver samples. Confirm the approved package version and installation URL before deploying to Salesforce.
+For sample package links, the download disclaimer, and the installation guide, see [Dynamics 365 Contact Center workspace in Salesforce](../../samples/CCW-Salesforce/README.md). This project is separate from the existing CTI driver samples.
 
 ### Standalone SDK
 
