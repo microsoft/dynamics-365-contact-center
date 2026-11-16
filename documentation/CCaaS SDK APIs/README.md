@@ -27,6 +27,12 @@ Embed SDK is designed for applications that run within an embedded environment, 
 
 You can refer to [sample implementation of CTIDriver utilizing Embed SDK](../../samples/GenericExampleCTIDriver/src/GenericExampleCTIDriver.ts).
 
+### Contact Center workspace in Salesforce
+
+For the CCW Salesforce project page, package availability and download disclaimer, prerequisites, and brief installation instructions, see [Dynamics 365 Contact Center workspace in Salesforce](../../samples/CCW-Salesforce/README.md).
+
+This project page is separate from the existing CTI driver samples. Confirm the approved package version and installation URL before deploying to Salesforce.
+
 ### Standalone SDK
 
 Standalone SDK provides the same powerful CCaaS integration capabilities but operates within the dynamics environment. It is useful for:
