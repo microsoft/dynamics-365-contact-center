@@ -18,6 +18,8 @@ Both links install **D365ContactCenter version `0.2.0.1`**, package version ID `
 
 This version was promoted from Beta to **Released on November 29, 2026** and is eligible for production installation, subject to org compatibility and permissions. It remains a second-generation unlocked package without a namespace, not a managed package. Validate installation, upgrades, and required workflows in a test org before production deployment.
 
+> This software is licensed to you under your organization’s Microsoft Dynamics 365 subscription. You may only use the software with Dynamics 365 and subject to the terms of your Dynamics 365 subscription agreement. If you do not have an active subscription for Dynamics 365, you may not use the software. © Microsoft Corporation
+
 ## Release notes - 0.2.0.1
 
 Built November 24, 2026; released November 29, 2026.
